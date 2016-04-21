@@ -6,3 +6,6 @@ first ideas
 
 Ideation
 ![](https://github.com/McQueenVincent/Images/blob/master/cast1.jpg)
+
+Model diagram
+![](https://github.com/coulsopatr/AVC-Design-Images/blob/master/AVC%20Shell%20Concept%20(illustrated).jpg?raw=true)
