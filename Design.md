@@ -15,3 +15,8 @@ Model
 
 Week 2:
 ![](https://github.com/coulsopatr/AVC-Design-Images/blob/master/IMG_1329.JPG)
+
+Week 3:
+
+The idea is that the final shell will be flush with the edge of the base plate, encasing all of the components while avoiding any interference with the wheels. The base plate will need to be altered and reprinted and the final shell will need to be printed as well. Since the dimensions for the shell are too large to be printed as one piece, it will need to be broken up into sections for printing and assembled afterwards.
+![](https://github.com/coulsopatr/AVC-Design-Images/blob/master/CCF10052016_00000.jpg)
