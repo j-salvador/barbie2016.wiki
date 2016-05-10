@@ -13,4 +13,5 @@ Model diagram
 Model
 ![](https://github.com/coulsopatr/AVC-Design-Images/blob/master/AVC%20Shell%20Concept.JPG?raw=true)
 
+Week 2:
 ![](https://github.com/coulsopatr/AVC-Design-Images/blob/master/IMG_1329.JPG)
