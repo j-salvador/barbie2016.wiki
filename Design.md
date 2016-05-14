@@ -43,5 +43,5 @@ Notes: - The shell will connect to the                                     chass
 
 Interior:
 
-![](https://github.com/coulsopatr/AVC-Design-Images/commit/74105da4c33d6da4d43589297c3dd06eab8dcfac)
+![](https://raw.githubusercontent.com/coulsopatr/AVC-Design-Images/59aee3ceb16fe43ead353973d13b8097ef64d640/AVC%20interior.jpg)
 
