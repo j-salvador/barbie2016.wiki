@@ -1,6 +1,7 @@
 Design concepts, development and final
 
 . From a hardware perspective, the prime objective is to have a robot that demonstrates maximum functionality. This is to be achieved by:
+
 •	keeping all components looking clean and tidy 
 
 •	dimensions that will not hinder the robot in the challenge
