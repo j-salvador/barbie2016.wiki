@@ -40,3 +40,8 @@ Notes: - The shell will connect to the                                     chass
 -Need to change the curve as battery is the same height as the components.  
 
 ![](https://github.com/coulsopatr/AVC-Design-Images/blob/master/CCF10052016_00000.jpg)
+
+Interior:
+
+![](https://github.com/coulsopatr/AVC-Design-Images/commit/74105da4c33d6da4d43589297c3dd06eab8dcfac)
+
