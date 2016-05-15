@@ -24,7 +24,8 @@ An example of this would be our design phase. We were waiting for the finished d
 
 ## Revised Plan ##
 This revised plan used the agile methodology for project managment:
-![Agile Gantt Chart](https://github.com/j-salvador/barbie2016/commit/e7866e6d2bb7bcb6ecd29aaa9d53b661d3c2783e)
+
+![Gantt Chart](http://imgur.com/5E4PTEv)
 
 N.B the arrows represents how the times working on task relate to each other.
 i.e Work on the qudrants will overlap, but design changes will occur after the final design is finished.
