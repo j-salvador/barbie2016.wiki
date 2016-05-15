@@ -52,3 +52,4 @@ Interior:
 
 ![](https://raw.githubusercontent.com/coulsopatr/AVC-Design-Images/59aee3ceb16fe43ead353973d13b8097ef64d640/AVC%20interior.jpg)
 
+Currently the AV is fictional at a hardware level by using the supplied parts giving to us at the beginning. We still want to use our designs and ideas to surround the RPi components and will continue to work towards this on FreeCAD.  
