@@ -1,7 +1,7 @@
 #Project management#
 
 ## Inital Plan##
-The initial plan followed the waterfall project management method:
+The initial plan followed the waterfall project management method
 1. Planning
 2. Design/Hardware
 3. 1st Quadrant
@@ -14,6 +14,7 @@ The initial plan followed the waterfall project management method:
 10.Design/Software Changes
 11. Review
 12. Report Writing
+
 [insert waterfall flowchart model]
 
 The waterfall model relies on the previous task being finished before starting the next. This means that one task that takes longer than expected can set the entire project finish time back. It also means that we could not work on more than 
