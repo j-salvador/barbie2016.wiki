@@ -21,6 +21,7 @@ one task at once, so we were not maximizing our resources (team members work loa
 
 An example of this would be our design phase. We were waiting for the finished design before implementing our software to the RPi. This meant that we couldn't test our code to progress through the quadrants. In order to solve this we used aspects of the agile methodology. 
 
+
 ## Revised Plan ##
 This revised plan used the agile methodology for project managment:
 1. Planning-->
