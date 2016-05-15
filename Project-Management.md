@@ -15,7 +15,7 @@ An example of this would be our design phase. We were waiting for the finished d
 This revised plan used the agile methodology for project managment:
 
 ![Flowchart Table Form](https://i.imgur.com/IR6Thon.png)
-![Gantt Chart](http://imgur.com/5E4PTEv)
+![Gantt Chart](https://i.imgur.com/3pd7QTs.png)
 
 The agile methodology focuses on producing small chunks of work. It focuses on results, rather than following a step by step "recipe". The benefit of this, is that we can work on multiple parts of the AVC at once rather than following each step through to completion before undertaking the next. It also means that we see tangible results quicker. 
 
