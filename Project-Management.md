@@ -1,7 +1,7 @@
 #Project management#
 
 ## Inital Plan##
-`
+
 1. Planning
 2. Design/Hardware
 3. 1st Quadrant
@@ -13,4 +13,3 @@
 9. 4th Quadrant
 10.Design/Software Changes
 11. review
-`
