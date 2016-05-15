@@ -2,18 +2,23 @@
 
 ## Inital Plan##
 The initial plan followed the waterfall project management method
-1. Planning
-2. Design/Hardware
-3. 1st Quadrant
-4. Design/Software Changes
-5. 2nd Quadrant
-6. Design/Software Changes
-7. 3rd Quadrant
-8. Design/Software Changes
-9. 4th Quadrant
-10. Design/Software Changes
-11. Review
-12. Report Writing
+Tasks
+|Task Symbol | Task Name | Predecessor | 
+|---|---|---|
+|A|Planning|n/a|
+|B|Hardware Prototype|A|
+|B2|Hardware/Design|A|
+|C|1st Quadrant|B|
+|D|Design/Software Changes|C|
+|E|2nd Quadrant|B|
+|F|Design/Software Changes|F|
+|G|3rd Quadrant|B|
+|H|Design/Software Changes|G|
+|I|4th Quadrant|B|
+|J|Design/Software Changes|I|
+|K|Review|D, F, H|
+|L|Report Writing|A|
+|M|Finish |B2, K, L| 
 
 [insert waterfall flowchart model]
 
