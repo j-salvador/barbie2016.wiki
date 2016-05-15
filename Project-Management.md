@@ -28,12 +28,6 @@ This revised plan used the agile methodology for project managment:
 
 [Gantt Chart](http://imgur.com/5E4PTEv)
 
-N.B the arrows represents how the times working on task relate to each other.
-i.e Work on the qudrants will overlap, but design changes will occur after the final design is finished.
-Report writing will occur throughout the project.
-
-[insert agile flowchart]
-
 The agile methodology focuses on producing small chunks of work. It focuses on results, rather than following a step by step "recipe". The benefit of this, is that we can work on multiple parts of the AVC at once rather than following each step through to completion before undertaking the next. It also means that we see tangible results quicker. 
 
 An example of us implementing the agile methodology was the design prototype. While the final design for the AVC had not been finished, we developed a working model for the AVC so that we could continue development and start software testing. Now when the design is finished we will have already made significant progress on the software. 
