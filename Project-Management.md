@@ -1,4 +1,4 @@
-1. #Project management#
+#Project management#
 
 ## Inital Plan##
 The initial plan followed the waterfall project management method:
