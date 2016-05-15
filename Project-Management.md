@@ -12,8 +12,8 @@ The initial plan followed the waterfall project management method:
 8. Design/Software Changes
 9. 4th Quadrant
 10.Design/Software Changes
-11. Review/Report Writing
-
+11. Review
+12. Report Writing
 [insert waterfall flowchart model]
 
 The waterfall model relies on the previous task being finished before starting the next. This means that one task that takes longer than expected can set the entire project finish time back. It also means that we could not work on more than 
@@ -24,17 +24,7 @@ An example of this would be our design phase. We were waiting for the finished d
 
 ## Revised Plan ##
 This revised plan used the agile methodology for project managment:
-1. Planning-->
-2.           Design/Hardware -------------------->
-3.           1st Quadrant ------------->
-4.                                                Design Changes ---->
-5.             2nd Quadrant --------------->
-6.                                                Design Changes ---->
-7.               3rd Quadrant ---------------->
-8.                                                Design Changes ---->
-9.                 4th Quadrant ----------------->
-10.                                               Design Changes ---->
-11. Review/Report Writing ----------------------------------------------------------->
+![Agile Gantt Chart](https://github.com/j-salvador/barbie2016/commit/e7866e6d2bb7bcb6ecd29aaa9d53b661d3c2783e)
 
 N.B the arrows represents how the times working on task relate to each other.
 i.e Work on the qudrants will overlap, but design changes will occur after the final design is finished.
