@@ -4,21 +4,22 @@
 The initial plan followed the waterfall project management method
 Tasks
 |Task Symbol | Task Name | Predecessor | 
-|---|---|---|
-|A|Planning|n/a|
-|B|Hardware Prototype|A|
-|B2|Hardware/Design|A|
-|C|1st Quadrant|B|
-|D|Design/Software Changes|C|
-|E|2nd Quadrant|B|
-|F|Design/Software Changes|F|
-|G|3rd Quadrant|B|
-|H|Design/Software Changes|G|
-|I|4th Quadrant|B|
-|J|Design/Software Changes|I|
-|K|Review|D, F, H|
-|L|Report Writing|A|
-|M|Finish |B2, K, L| 
+|-------|-------|-------|
+| A | Planning | n/a |
+| B | Hardware Prototype | A |
+| B2| Hardware/Design | A |
+| C | 1st Quadrant | B |
+| D | Design/Software Changes | C |
+| E | 2nd Quadrant | B |
+| F | Design/Software Changes | F |
+| G | 3rd Quadrant | B |
+| H | Design/Software Changes | G |
+| I | 4th Quadrant | B |
+| J | Design/Software Changes | I |
+| K | Review | D, F, H |
+| L | Report Writing | A |
+| M | Finish | B2, K, L 
+ 
 
 [insert waterfall flowchart model]
 
