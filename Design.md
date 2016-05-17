@@ -55,4 +55,4 @@ Interior:
 Currently the AV is fictional at a hardware level by using the supplied parts giving to us at the beginning. We still want to use our designs and ideas to surround the RPi components and will continue to work towards this on FreeCAD.  
 
 Created hinge for the IR scanner to be screwed to 
-![](https://github.com/McQueenVincent/Images/blob/master/irhinge.pdf)
+![](https://github.com/McQueenVincent/Images/blob/master/irhing.png)
