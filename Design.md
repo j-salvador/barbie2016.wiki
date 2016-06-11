@@ -56,3 +56,11 @@ Currently the AV is fictional at a hardware level by using the supplied parts gi
 
 Created hinge for the IR scanner to be screwed to 
 ![](https://github.com/McQueenVincent/Images/blob/master/irhing.png)
+
+**Dimensions** (in mm)
+
+Chassis: 55x150
+Wheel diameter: 55
+Full Robot Dimensions: Height - 120
+                       Width - 65
+                       Length - 155
