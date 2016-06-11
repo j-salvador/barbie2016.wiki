@@ -64,3 +64,7 @@ Wheel diameter: 55
 Full Robot Dimensions: Height - 120
                        Width - 65
                        Length - 155
+
+**Camera Specs**
+
+320x240p
