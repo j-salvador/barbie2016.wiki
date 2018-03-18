@@ -1,6 +1,6 @@
-#Project management#
+# Project management
 
-## Inital Plan##
+## Initial Plan
 The initial plan followed the waterfall project management method
 
 ![Flowchart Table Form](https://i.imgur.com/UEr486F.png)
